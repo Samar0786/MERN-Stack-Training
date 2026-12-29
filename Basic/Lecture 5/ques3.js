@@ -9,3 +9,4 @@ if ((a < b && a > c) || (a > c && a < b)){
 }else{
     console.log(c);
 }
+
